@@ -4,7 +4,7 @@ const inputFieldEl = document.getElementById("result");
 
 for(let i=0; i<buttonsEl.length; ++i){
     buttonsEl[i].addEventListener("click", () => {
-        // console.log(buttonsEl[i].innerText);
+        // console.log(buttonsEl[i].innerText);     // or,
         const buttonValue = buttonsEl[i].textContent;
 
         if(buttonValue === "C"){
@@ -27,8 +27,8 @@ function clearOutput(){
 }
 
 function correctionInput(){
-    const output = inputFieldEl.value;
-    inputFieldEl.value = output.substring(0, output.length-1);
+    const text = inputFieldEl.value;
+    inputFieldEl.value = text.substring(0, text.length-1);
 }
 
 function calculateResult(){

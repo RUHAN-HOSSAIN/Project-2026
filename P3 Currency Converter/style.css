@@ -1,0 +1,60 @@
+body{
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.container{
+    background-color: #159cd1;
+    color: #fff;
+
+    text-align: center;
+
+    margin: 100px auto auto;
+    /* margin-top: 100px; */
+    padding: 10px;
+
+    border-radius: 10px;
+    box-shadow: 4px 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.currency-container{
+    padding: 20px;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+.currency-container select{
+    padding: 10px;
+    border: none;
+    border-radius: 3px;
+    /* outline: none;  Niceh   :focus  use korce, tai akhane outline dilam na!! same kaj kore*/
+}
+
+.currency-container input{
+    border: none;
+    /* outline: none;  Niceh   :focus  use korce, tai akhane outline dilam na!! same kaj kore*/
+    
+    background: transparent;
+    color: #fff;
+    font-size: 24px;
+    /* font-weight: bold; */
+    text-align: right;
+}
+
+select:focus, 
+input:focus{
+    outline: 0;
+}
+
+.exchange-rate{
+    font-size: 16px;
+    font-weight: 600;
+}
